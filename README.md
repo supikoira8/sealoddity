@@ -1,4 +1,4 @@
-<p align="center">
+<div align="center">
 
 Seal - He/they - 19yo - Finnish
 <br>
@@ -20,4 +20,4 @@ Basic DNI criteria, just don't be a weirdo and we're good 😭 thanks a bunch
 
 
 
-</p>
+</div>
