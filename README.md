@@ -2,15 +2,13 @@
 
 Seal - He/they - 19yo - Finnish
 <br>
-⋆｡°✩
-
-*Like my profile says, I mainly hang around the bakery, spawn or just wander around the map*
-<br>
 
 ⋆｡°✩
 <br>
 I don't mind if people hide/cover up my pony! Feel free to sit with me as well :D 
+
 <br>
+
 I'm mostly offtab so please leave a whisper if you want my attention
 <br>
 ⋆｡°✩
